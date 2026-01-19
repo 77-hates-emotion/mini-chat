@@ -1,0 +1,15 @@
+{
+  "hash": "19af43f3",
+  "configHash": "ee86c28a",
+  "lockfileHash": "38c355b6",
+  "browserHash": "8bb93304",
+  "optimized": {
+    "socket.io-client": {
+      "src": "../../../../../../node_modules/socket.io-client/build/esm/index.js",
+      "file": "socket__io-client.js",
+      "fileHash": "2bcefbe5",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}
